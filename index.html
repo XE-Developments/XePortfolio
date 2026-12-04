@@ -1,109 +1,21 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#07080a">
-  <meta name="description" content="XE — Creative Developer. A cinematic 3D digital experience.">
-  <title>XE — Beyond the Interface</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
-</head>
-<body>
-  <div class="preloader" id="preloader">
-    <div class="preloader-brand">XE<span>.</span></div>
-    <div class="preloader-track"><i id="load-progress"></i></div>
-    <p>CRAFTING THE EXPERIENCE</p>
-  </div>
-
-  <canvas id="webgl" aria-label="Interactive 3D chrome sculpture"></canvas>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="vignette" aria-hidden="true"></div>
-  <div class="cursor" id="cursor" aria-hidden="true"><span>DRAG</span></div>
-
-  <header class="header">
-    <a class="logo" href="#top" aria-label="XE home">XE<span>.</span></a>
-    <nav class="nav">
-      <a href="#vision">VISION</a>
-      <a href="#craft">CRAFT</a>
-      <a href="#projects">PROJECTS</a>
-    </nav>
-    <a class="header-cta" href="#contact">LET'S CONNECT <span>↗</span></a>
-    <button class="menu-button" id="menu-button" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
-  </header>
-  <div class="mobile-menu" id="mobile-menu">
-    <a href="#vision">VISION</a><a href="#craft">CRAFT</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
-  </div>
-
-  <main id="top">
-    <section class="panel hero" data-scene="hero">
-      <div class="hero-meta mono"><span>INDEPENDENT CREATIVE DEVELOPER</span><span>INDIA · AVAILABLE WORLDWIDE</span></div>
-      <div class="hero-copy">
-        <p class="eyebrow reveal">DIGITAL EXPERIENCES / 001</p>
-        <h1 class="hero-title"><span class="title-top">BEYOND</span><span class="title-bottom">THE <em>INTERFACE.</em></span></h1>
-        <div class="hero-subrow">
-          <p>Immersive websites. Thoughtful products.<br>Technology shaped by imagination.</p>
-          <a class="circle-cta" href="#vision"><span>SCROLL TO<br>EXPLORE</span><b>↓</b></a>
-        </div>
-      </div>
-      <div class="hero-side mono"><span>MOVE YOUR CURSOR</span><span>TO INTERACT WITH THE OBJECT</span></div>
-      <div class="hero-bottom mono"><span>XE — CREATIVE DEVELOPER</span><span class="scroll-indicator"><i></i> SCROLL TO DISCOVER</span><span>01 / 04</span></div>
-    </section>
-
-    <section class="panel vision" id="vision" data-scene="vision">
-      <div class="section-label mono"><span>01 / THE VISION</span><span>IDEAS IN MOTION</span></div>
-      <div class="vision-content">
-        <p class="eyebrow reveal">A DIFFERENT WAY TO EXPERIENCE THE WEB</p>
-        <h2 class="display-title reveal">NOT JUST<br>A WEBSITE.<br><em>A WORLD.</em></h2>
-        <p class="section-copy reveal">The best digital experiences do more than display information. They create a feeling, invite exploration and make every interaction matter.</p>
-      </div>
-      <div class="side-note mono">SCROLL TO<br>SHIFT PERSPECTIVE</div>
-      <div class="section-bottom mono"><span>FORM FOLLOWS FEELING</span><span>02 / 04</span></div>
-    </section>
-
-    <section class="panel craft" id="craft" data-scene="craft">
-      <div class="section-label mono"><span>02 / THE CRAFT</span><span>DESIGN × TECHNOLOGY</span></div>
-      <div class="craft-content">
-        <p class="eyebrow reveal">BUILT AT THE INTERSECTION</p>
-        <h2 class="display-title reveal">CODE WITH<br><em>CHARACTER.</em></h2>
-        <div class="craft-grid reveal">
-          <article><span class="mono">01 — WEBGL</span><h3>3D WORLDS</h3><p>Real-time scenes, materials, lighting and motion that respond to the visitor.</p></article>
-          <article><span class="mono">02 — MOTION</span><h3>SCROLL STORIES</h3><p>Scroll-driven sequences that connect narrative, interaction and visual rhythm.</p></article>
-          <article><span class="mono">03 — DIGITAL</span><h3>USEFUL PRODUCTS</h3><p>Responsive interfaces and practical products, designed to work beautifully.</p></article>
-        </div>
-      </div>
-      <div class="section-bottom mono"><span>DETAIL IS THE EXPERIENCE</span><span>03 / 04</span></div>
-    </section>
-
-    <section class="panel projects" id="projects" data-scene="projects">
-      <div class="section-label mono"><span>03 / SELECTED DIRECTIONS</span><span>EXPERIMENTS & PRODUCTS</span></div>
-      <div class="projects-content">
-        <p class="eyebrow reveal">A FEW WORLDS I'M BUILDING</p>
-        <h2 class="display-title reveal">MADE TO<br><em>MOVE YOU.</em></h2>
-        <div class="project-list reveal">
-          <a href="#contact"><span class="mono">01</span><strong>XE STORE</strong><small>COMMERCE / DIGITAL PRODUCT</small><b>↗</b></a>
-          <a href="#contact"><span class="mono">02</span><strong>XE LIVE STUDIO</strong><small>STREAMING / APPLICATION</small><b>↗</b></a>
-          <a href="#contact"><span class="mono">03</span><strong>LUMEFOLD</strong><small>PHOTOGRAPHY / CREATIVE PLATFORM</small><b>↗</b></a>
-          <a href="#contact"><span class="mono">04</span><strong>XE VISION AI</strong><small>AI / IMAGE INTELLIGENCE</small><b>↗</b></a>
-        </div>
-      </div>
-      <div class="section-bottom mono"><span>EXPERIMENT. REFINE. RELEASE.</span><span>04 / 04</span></div>
-    </section>
-
-    <section class="panel contact" id="contact" data-scene="contact">
-      <div class="section-label mono"><span>04 / NEXT</span><span>LET'S MAKE SOMETHING MATTER</span></div>
-      <div class="contact-content">
-        <p class="eyebrow reveal">HAVE AN IDEA WORTH EXPLORING?</p>
-        <h2 class="contact-title reveal">LET'S<br><em>CREATE</em><br>WHAT'S NEXT.</h2>
-        <a class="contact-link" href="mailto:hello@xe.dev">START A CONVERSATION <span>↗</span></a>
-      </div>
-      <footer class="footer mono"><a class="logo" href="#top">XE<span>.</span></a><span>DESIGNED WITH CURIOSITY</span><span>© <b id="year"></b> XE</span></footer>
-    </section>
-  </main>
-
-  <div class="progress"><i id="page-progress"></i></div>
-  <script type="module" src="./main.js"></script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090a0c"><meta name="description" content="XE — Creative Developer. I turn ideas into digital products, immersive websites and useful tools."><title>XE — Creative Developer</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="./style.css"></head><body>
+<div class="loader" id="loader"><div>XE<span>®</span></div><i></i><small>LOADING DIGITAL PLAYGROUND</small></div><canvas id="world"></canvas><div class="grain"></div><div class="pointer" id="pointer">MOVE</div>
+<header class="topbar"><a class="wordmark" href="#home">XE<span>®</span></a><div class="top-status"><i></i> INDEPENDENT CREATIVE DEVELOPER</div><button class="nav-trigger" id="navTrigger">MENU <b>＋</b></button></header>
+<nav class="overlay-nav" id="overlayNav"><div class="nav-top"><span>WHERE TO?</span><button id="navClose">CLOSE ×</button></div><a href="#about"><small>01</small> ABOUT ME <b>↗</b></a><a href="#what"><small>02</small> WHAT I DO <b>↗</b></a><a href="#work"><small>03</small> SELECTED WORK <b>↗</b></a><a href="#journey"><small>04</small> THE JOURNEY <b>↗</b></a><a href="#contact"><small>05</small> CONTACT <b>↗</b></a><div class="nav-foot"><span>XE — CREATIVE DEVELOPER</span><span>BUILDING FROM CURIOSITY.</span></div></nav>
+<main>
+<section class="hero" id="home"><div class="hero-grid"></div><div class="hero-intro micro"><span>PORTFOLIO / 2026</span><span>WEB · APP · CREATIVE TECHNOLOGY</span></div><div class="hero-title-wrap"><p class="overline">HELLO, I'M XE. I BUILD THINGS FOR THE DIGITAL WORLD.</p><h1 class="hero-title"><span>THINK</span><span class="line-two">. MAKE</span><span class="line-three">. <em>IMPACT.</em></span></h1></div><div class="hero-sticker">IDEAS<br>INTO<br><strong>REALITY</strong><i>✳</i></div><div class="hero-bottom"><p>Developer by curiosity.<br>Creator by instinct.</p><a href="#about">SCROLL TO EXPLORE <b>↓</b></a><span>KERALA, INDIA<br>WORKING WORLDWIDE</span></div><div class="hero-count">01 / 05</div></section>
+<section class="about section" id="about"><div class="section-top"><span>01 / ABOUT ME</span><span>THE PERSON BEHIND THE PIXELS</span></div><div class="about-layout"><div><p class="eyebrow">A LITTLE CONTEXT</p><h2>I'M NOT HERE<br>TO JUST <em>CODE.</em></h2><div class="about-symbol">XE<span>®</span></div></div><div class="about-text"><p class="about-lead">I'm XE — a creative developer who likes turning “what if?” into something people can actually use.</p><p>I work across websites, applications and digital products. I enjoy the full process: figuring out the idea, designing how it should feel, building the experience, connecting the systems behind it and making it work in the real world.</p><p>I'm naturally curious about new tools and technologies. One day that means shaping an e-commerce flow; another day it's experimenting with 3D, streaming tools or AI-powered photo workflows. I learn by making, testing and improving.</p><div class="about-signoff"><span>MY DEFAULT MODE</span><strong>CURIOUS. PRACTICAL. ALWAYS BUILDING.</strong></div></div></div><div class="about-bottom"><span>NOT JUST PIXELS. PURPOSE.</span><span>02 — KEEP SCROLLING ↓</span></div></section>
+<div class="ticker"><div>BUILD <b>✳</b> EXPERIMENT <b>✳</b> IMPROVE <b>✳</b> REPEAT <b>✳</b> BUILD <b>✳</b> EXPERIMENT <b>✳</b> IMPROVE <b>✳</b> REPEAT <b>✳</b></div></div>
+<section class="what section" id="what"><div class="section-top"><span>02 / WHAT I DO</span><span>FROM FIRST IDEA TO LIVE PRODUCT</span></div><div class="section-heading"><h2>DIFFERENT<br>TOOLS. <em>ONE MINDSET.</em></h2><p>I like working where design, engineering and experimentation overlap. Here's where I spend my creative energy.</p></div><div class="cap-grid">
+<article class="cap"><div class="cap-top">01 / DIGITAL EXPERIENCES <b>↗</b></div><div class="art web-art"><div class="wire-window"><i></i><i></i><i></i><div class="wire-orb"></div><div class="wire-lines"><b></b><b></b><b></b></div></div></div><h3>WEB DEVELOPMENT</h3><p>Responsive websites, animated interfaces, landing pages and interactive experiences built to feel as good as they function.</p><small>HTML / CSS / JAVASCRIPT / GSAP / THREE.JS</small></article>
+<article class="cap"><div class="cap-top">02 / PRODUCT BUILDING <b>↗</b></div><div class="art app-art"><div class="device"><div class="device-screen"><b>XE.</b><div class="bars"><i></i><i></i><i></i><i></i><i></i></div><div class="pill"></div></div></div></div><h3>APP DEVELOPMENT</h3><p>Mobile product concepts, streaming workflows, app interfaces and the systems that connect devices to services.</p><small>ANDROID / JAVA / API INTEGRATION / UX</small></article>
+<article class="cap"><div class="cap-top">03 / CONNECTIVE SYSTEMS <b>↗</b></div><div class="art stack-art"><div class="cube"><i></i><i></i><i></i></div><span>DATA ↔ PRODUCT ↔ PEOPLE</span></div><h3>BACKEND & INTEGRATION</h3><p>Databases, authentication, payments, cloud storage and deployment workflows that make digital products usable.</p><small>SUPABASE / R2 / RAZORPAY / GITHUB</small></article>
+<article class="cap"><div class="cap-top">04 / THE EXPERIMENTAL SIDE <b>↗</b></div><div class="art lab-art"><div class="rings"><i></i><i></i><i></i><b>AI</b></div><span>TEST / LEARN / REPEAT</span></div><h3>AI & CREATIVE TECH</h3><p>Exploring computer vision, intelligent image organization, creative coding and new ways to automate the repetitive.</p><small>AI WORKFLOWS / IMAGE PROCESSING / WEBGL</small></article></div></section>
+<section class="work section" id="work"><div class="section-top"><span>03 / SELECTED WORK</span><span>IDEAS I'M TURNING INTO PRODUCTS</span></div><div class="section-heading"><h2>THE WORK<br>DOES THE <em>TALKING.</em></h2><p>Some are active builds, some are evolving concepts and experiments. Each one starts with a problem worth solving.</p></div><div class="work-grid">
+<a class="work-card wide" href="#contact"><div class="visual store"><div class="store-window"><div class="store-top">XE STORE <small>OBJECTS / GOODS / EVERYDAY</small></div><div class="store-title">LESS,<br><em>BUT BETTER.</em></div><div class="store-product"></div></div><label>01</label></div><div class="work-meta"><div><small>ECOMMERCE / WEB PLATFORM</small><h3>XE STORE</h3></div><span>IN DEVELOPMENT ↗</span></div><p>A clean shopping experience with product management, Supabase data and payment integration.</p></a>
+<a class="work-card" href="#contact"><div class="visual live"><div class="phone"><small>XE LIVE</small><b>◉</b><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i></div><small>STREAM / CREATE / CONNECT</small></div><label>02</label></div><div class="work-meta"><div><small>APP / STREAMING TOOL</small><h3>XE LIVE STUDIO</h3></div><span>CONCEPT / BUILD ↗</span></div><p>A creator-focused streaming app concept with overlays, screen capture and broadcast controls.</p></a>
+<a class="work-card" href="#contact"><div class="visual fold"><div class="fold-word">LUME<br>FOLD.</div><div class="photos"><i></i><i></i><i></i></div><label>03</label></div><div class="work-meta"><div><small>CREATIVE PLATFORM / GALLERIES</small><h3>LUMEFOLD / XE MOMENTS</h3></div><span>IN DEVELOPMENT ↗</span></div><p>A photography platform exploring private galleries, digital albums and smart image workflows.</p></a>
+<a class="work-card wide" href="#contact"><div class="visual vision"><div class="vision-ui"><div>XE VISION <small>IMAGE INTELLIGENCE / 001</small></div><div class="target"><i></i><b>+</b><small>SUBJECT DETECTED</small></div><div class="data"><i></i><i></i><i></i><i></i></div></div><label>04</label></div><div class="work-meta"><div><small>AI / COMPUTER VISION</small><h3>XE VISION AI</h3></div><span>EXPERIMENTAL ↗</span></div><p>Experiments in face grouping, blur detection, duplicate filtering and intelligent photo selection.</p></a></div></section>
+<section class="journey section" id="journey"><div class="section-top"><span>04 / THE JOURNEY</span><span>STILL LEARNING. STILL SHIPPING.</span></div><div class="journey-layout"><div><h2>ALWAYS<br>IN <em>PROGRESS.</em></h2><p class="journey-lead">I don't see development as a fixed destination. It's a cycle of curiosity, building, breaking things, learning and making the next version better.</p></div><div class="timeline"><article><small>01 / DISCOVER</small><h3>START WITH A QUESTION</h3><p>Find the problem, explore possibilities and understand what a useful solution could look like.</p></article><article><small>02 / EXPLORE</small><h3>LEARN BY MAKING</h3><p>Test technologies, sketch interactions and build small prototypes to turn an idea into something tangible.</p></article><article><small>03 / BUILD</small><h3>CONNECT THE PIECES</h3><p>Bring the interface, logic, data and infrastructure together into a working product.</p></article><article><small>04 / IMPROVE</small><h3>MAKE THE NEXT VERSION BETTER</h3><p>Refine the details, improve performance and keep learning from the things that don't work.</p></article></div></div><div class="stamp">ALWAYS<br>EVOLVING ↗</div></section>
+<section class="contact section" id="contact"><div class="contact-orbit"><i></i><i></i><i></i><b>XE</b></div><div class="section-top"><span>05 / YOUR TURN</span><span>LET'S MAKE SOMETHING GOOD</span></div><p class="eyebrow">HAVE A PROJECT, IDEA OR JUST A GOOD QUESTION?</p><h2>LET'S MAKE<br><em>IT REAL.</em></h2><a class="contact-button" href="mailto:hello@xe.dev">START A CONVERSATION <b>↗</b></a><div class="contact-foot"><span>XE — CREATIVE DEVELOPER</span><span>BUILT WITH CURIOSITY, NOT SHORTCUTS.</span><span>© <b id="year"></b> XE</span></div></section>
+</main><script type="module" src="./app.js"></script></body></html>
