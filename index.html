@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07080a">
+  <meta name="description" content="XE — Creative Developer. A cinematic 3D digital experience.">
+  <title>XE — Beyond the Interface</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="preloader-brand">XE<span>.</span></div>
+    <div class="preloader-track"><i id="load-progress"></i></div>
+    <p>CRAFTING THE EXPERIENCE</p>
+  </div>
+
+  <canvas id="webgl" aria-label="Interactive 3D chrome sculpture"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span>DRAG</span></div>
+
+  <header class="header">
+    <a class="logo" href="#top" aria-label="XE home">XE<span>.</span></a>
+    <nav class="nav">
+      <a href="#vision">VISION</a>
+      <a href="#craft">CRAFT</a>
+      <a href="#projects">PROJECTS</a>
+    </nav>
+    <a class="header-cta" href="#contact">LET'S CONNECT <span>↗</span></a>
+    <button class="menu-button" id="menu-button" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+  </header>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#vision">VISION</a><a href="#craft">CRAFT</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
+  </div>
+
+  <main id="top">
+    <section class="panel hero" data-scene="hero">
+      <div class="hero-meta mono"><span>INDEPENDENT CREATIVE DEVELOPER</span><span>INDIA · AVAILABLE WORLDWIDE</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal">DIGITAL EXPERIENCES / 001</p>
+        <h1 class="hero-title"><span class="title-top">BEYOND</span><span class="title-bottom">THE <em>INTERFACE.</em></span></h1>
+        <div class="hero-subrow">
+          <p>Immersive websites. Thoughtful products.<br>Technology shaped by imagination.</p>
+          <a class="circle-cta" href="#vision"><span>SCROLL TO<br>EXPLORE</span><b>↓</b></a>
+        </div>
+      </div>
+      <div class="hero-side mono"><span>MOVE YOUR CURSOR</span><span>TO INTERACT WITH THE OBJECT</span></div>
+      <div class="hero-bottom mono"><span>XE — CREATIVE DEVELOPER</span><span class="scroll-indicator"><i></i> SCROLL TO DISCOVER</span><span>01 / 04</span></div>
+    </section>
+
+    <section class="panel vision" id="vision" data-scene="vision">
+      <div class="section-label mono"><span>01 / THE VISION</span><span>IDEAS IN MOTION</span></div>
+      <div class="vision-content">
+        <p class="eyebrow reveal">A DIFFERENT WAY TO EXPERIENCE THE WEB</p>
+        <h2 class="display-title reveal">NOT JUST<br>A WEBSITE.<br><em>A WORLD.</em></h2>
+        <p class="section-copy reveal">The best digital experiences do more than display information. They create a feeling, invite exploration and make every interaction matter.</p>
+      </div>
+      <div class="side-note mono">SCROLL TO<br>SHIFT PERSPECTIVE</div>
+      <div class="section-bottom mono"><span>FORM FOLLOWS FEELING</span><span>02 / 04</span></div>
+    </section>
+
+    <section class="panel craft" id="craft" data-scene="craft">
+      <div class="section-label mono"><span>02 / THE CRAFT</span><span>DESIGN × TECHNOLOGY</span></div>
+      <div class="craft-content">
+        <p class="eyebrow reveal">BUILT AT THE INTERSECTION</p>
+        <h2 class="display-title reveal">CODE WITH<br><em>CHARACTER.</em></h2>
+        <div class="craft-grid reveal">
+          <article><span class="mono">01 — WEBGL</span><h3>3D WORLDS</h3><p>Real-time scenes, materials, lighting and motion that respond to the visitor.</p></article>
+          <article><span class="mono">02 — MOTION</span><h3>SCROLL STORIES</h3><p>Scroll-driven sequences that connect narrative, interaction and visual rhythm.</p></article>
+          <article><span class="mono">03 — DIGITAL</span><h3>USEFUL PRODUCTS</h3><p>Responsive interfaces and practical products, designed to work beautifully.</p></article>
+        </div>
+      </div>
+      <div class="section-bottom mono"><span>DETAIL IS THE EXPERIENCE</span><span>03 / 04</span></div>
+    </section>
+
+    <section class="panel projects" id="projects" data-scene="projects">
+      <div class="section-label mono"><span>03 / SELECTED DIRECTIONS</span><span>EXPERIMENTS & PRODUCTS</span></div>
+      <div class="projects-content">
+        <p class="eyebrow reveal">A FEW WORLDS I'M BUILDING</p>
+        <h2 class="display-title reveal">MADE TO<br><em>MOVE YOU.</em></h2>
+        <div class="project-list reveal">
+          <a href="#contact"><span class="mono">01</span><strong>XE STORE</strong><small>COMMERCE / DIGITAL PRODUCT</small><b>↗</b></a>
+          <a href="#contact"><span class="mono">02</span><strong>XE LIVE STUDIO</strong><small>STREAMING / APPLICATION</small><b>↗</b></a>
+          <a href="#contact"><span class="mono">03</span><strong>LUMEFOLD</strong><small>PHOTOGRAPHY / CREATIVE PLATFORM</small><b>↗</b></a>
+          <a href="#contact"><span class="mono">04</span><strong>XE VISION AI</strong><small>AI / IMAGE INTELLIGENCE</small><b>↗</b></a>
+        </div>
+      </div>
+      <div class="section-bottom mono"><span>EXPERIMENT. REFINE. RELEASE.</span><span>04 / 04</span></div>
+    </section>
+
+    <section class="panel contact" id="contact" data-scene="contact">
+      <div class="section-label mono"><span>04 / NEXT</span><span>LET'S MAKE SOMETHING MATTER</span></div>
+      <div class="contact-content">
+        <p class="eyebrow reveal">HAVE AN IDEA WORTH EXPLORING?</p>
+        <h2 class="contact-title reveal">LET'S<br><em>CREATE</em><br>WHAT'S NEXT.</h2>
+        <a class="contact-link" href="mailto:hello@xe.dev">START A CONVERSATION <span>↗</span></a>
+      </div>
+      <footer class="footer mono"><a class="logo" href="#top">XE<span>.</span></a><span>DESIGNED WITH CURIOSITY</span><span>© <b id="year"></b> XE</span></footer>
+    </section>
+  </main>
+
+  <div class="progress"><i id="page-progress"></i></div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
